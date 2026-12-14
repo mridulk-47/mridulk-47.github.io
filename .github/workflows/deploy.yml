@@ -26,6 +26,19 @@ jobs:
           cache: npm
 
       - run: npm ci
+
+      # Project sites (repo name != owner.github.io) need a basePath.
+      - name: Set base path for project sites
+        run: |
+          name="${{ github.event.repository.name }}"
+          owner="${{ github.repository_owner }}"
+          if [ "$name" != "${owner}.github.io" ]; then
+            echo "NEXT_PUBLIC_BASE_PATH=/$name" >> "$GITHUB_ENV"
+            echo "NEXT_PUBLIC_SITE_URL=https://${owner}.github.io/${name}" >> "$GITHUB_ENV"
+          else
+            echo "NEXT_PUBLIC_SITE_URL=https://${owner}.github.io" >> "$GITHUB_ENV"
+          fi
+
       - run: npm run build
 
       - uses: actions/upload-pages-artifact@v3
