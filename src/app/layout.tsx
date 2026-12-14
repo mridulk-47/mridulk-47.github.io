@@ -41,7 +41,7 @@ export function generateMetadata(): Metadata {
       type: "profile",
       url: base,
       siteName: config.name,
-      images: [{ url: "/og-image.png", width: 1200, height: 630, alt: config.name }],
+      images: [{ url: "/headshot.jpeg", width: 960, height: 969, alt: config.name }],
     },
     twitter: {
       card: "summary_large_image",
