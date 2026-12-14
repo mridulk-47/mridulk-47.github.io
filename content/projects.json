@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ddos-multiclass-cloud",
+    "title": "Multi-Class DDoS Detection in Cloud Environments",
+    "role": "Lead Researcher",
+    "funder": "ICKECS 2026 (Best Paper)",
+    "period_start": "2026",
+    "period_end": "2026",
+    "description": "Developed a highly optimized Random Forest and XGBoost model to detect multi-class Distributed Denial of Service (DDoS) attacks in cloud networks, achieving high accuracy and significantly reducing prediction errors.",
+    "links": [],
+    "tags": ["Cybersecurity", "Random Forest", "XGBoost"]
+  },
+  {
+    "id": "bloodlink",
+    "title": "BloodLink: AI-Powered Blood Donation Platform",
+    "role": "Lead Developer",
+    "funder": "Academic Research Project",
+    "period_start": "2026",
+    "period_end": "2026",
+    "description": "Built a scalable, AI-powered blood management platform using Next.js 16 and React Server Components. Integrated predictive analytics using EMA for inventory forecasting and designed an offline-first Progressive Web App (PWA) for low-bandwidth environments.",
+    "links": [],
+    "tags": ["Machine Learning", "Web Dev", "Healthcare", "Next.js"]
+  },
+  {
+    "id": "emotion-detection-app",
+    "title": "Interactive Emotion Detection Web App",
+    "role": "Developer",
+    "funder": "AR Atelier Hackathon (2nd Place)",
+    "period_start": "2023",
+    "period_end": "2023",
+    "description": "Engineered a real-time web application that detects user emotions. Handled both the frontend UI and the Python-based machine learning backend, securing 2nd place in the hackathon.",
+    "links": [],
+    "tags": ["Python", "JavaScript", "NLP"]
+  },
+  {
+    "id": "calibrated-surrogates",
+    "title": "Calibrated Surrogates for Engineering Design",
+    "role": "PI",
+    "funder": "National Science Foundation",
+    "amount": "$612,000",
+    "period_start": "2024-09",
+    "period_end": "2027-08",
+    "description": "Building multi-fidelity surrogate models with guaranteed calibration for aerospace and energy systems design, in partnership with two national laboratories.",
+    "links": [
+      { "label": "Lab page", "url": "https://adaptive-learning-lab.example.edu/projects/calibrated-surrogates" }
+    ],
+    "tags": ["surrogate modeling", "uncertainty", "engineering"],
+    "hidden": true
+  },
+  {
+    "id": "equation-discovery",
+    "title": "Interpretable Equation Discovery from Noisy Data",
+    "role": "PI",
+    "funder": "Department of Energy",
+    "amount": "$480,000",
+    "period_start": "2023-01",
+    "period_end": "2026-12",
+    "description": "Developing symbolic regression methods that recover governing equations from sparse, noisy observations in fluid dynamics and ecology.",
+    "links": [
+      { "label": "Code", "url": "https://github.com/adaptive-learning-lab/sindy-plus" }
+    ],
+    "tags": ["symbolic regression", "physics-informed", "interpretability"],
+    "hidden": true
+  },
+  {
+    "id": "clinical-decision-support",
+    "title": "Clinical Decision Support with Conformal Prediction",
+    "role": "Co-PI",
+    "funder": "National Institutes of Health",
+    "amount": "$1.2M (subaward)",
+    "period_start": "2022-07",
+    "period_end": "2025-06",
+    "description": "Collaborating with the School of Medicine on distribution-free uncertainty for clinical risk scores, with an emphasis on subgroup calibration.",
+    "links": [],
+    "tags": ["conformal prediction", "healthcare", "fairness"],
+    "hidden": true
+  },
+  {
+    "id": "adaptive-experiments",
+    "title": "Adaptive Experiment Design for Materials Discovery",
+    "role": "Collaborator",
+    "funder": "Internal seed grant",
+    "amount": "$75,000",
+    "period_start": "2021-03",
+    "period_end": "2024-02",
+    "description": "Early-stage work on bandit-based experiment design for thin-film materials, which grew into the AdaptiveBench benchmark suite.",
+    "links": [
+      { "label": "Dataset", "url": "https://zenodo.org/records/10451234" }
+    ],
+    "tags": ["active learning", "materials", "benchmarks"],
+    "hidden": true
+  },
+  {
+    "id": "low-resource-nlp",
+    "title": "Low-Resource NLP for Bengali and Regional Languages",
+    "role": "PI",
+    "funder": "University research grant",
+    "amount": "$12,000",
+    "period_start": "2025-06",
+    "period_end": "2026-12",
+    "description": "Building evaluation benchmarks and compact models for Bengali text classification and summarization, targeting deployment on modest hardware.",
+    "links": [],
+    "tags": ["NLP", "low-resource languages", "Bengali", "efficiency"],
+    "hidden": true
+  }
+]

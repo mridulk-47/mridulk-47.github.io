@@ -1,0 +1,276 @@
+% ============================================================
+% PUBLICATIONS DATABASE
+% To add a publication: export BibTeX from Zotero / Google Scholar,
+% paste it at the bottom of this file, then edit the fields below.
+%
+% Custom fields:
+%   selected     = {true}        -> shows on the homepage (use sparingly)
+%   status       = {Published}   -> Published | Accepted | Under Review | Ongoing
+%   corresponding = {true}       -> marks you as corresponding author
+%   pdf          = {/papers/foo.pdf}   -> link to PDF in /public
+%   code         = {https://github.com/...}
+%   doi          = {10.xxxx/...}
+%   url          = {https://...}
+%   abstract     = {...}
+% ============================================================
+
+@inproceedings{sikder2026radar-human,
+  title     = {Multimodal CNN Fusion for Radar-Based Human Detection Using 1D Time-Series and 2D Image Representations},
+  author    = {Sikder, Mridul and Kayser, S. M. Monowar and Miah, M D Hafiz and Alam, Sahin},
+  booktitle = {Proceedings of the IEEE International Conference on Emerging Systems and Computing Innovation (ESCI 2026)},
+  year      = {2026},
+  doi       = {10.1109/ESCI68015.2026.11493229},
+  url       = {https://ieeexplore.ieee.org/document/11493229},
+  abstract  = {Radar-based human detection has gained significant importance in surveillance, security, and smart monitoring systems due to its robustness in low-visibility conditions and privacy-sensitive environments. While recent studies have explored deep learning for radar data analysis, they typically specialize in either one-dimensional time-series or two-dimensional image representations, potentially limiting their feature extraction capability. This study proposes a unified multimodal convolutional neural network framework that simultaneously processes both 1D time-series radar signals and 2D radar image representations from the same Ultra-Wideband radar acquisitions. The approach addresses critical data challenges including variable-length sequences through zero-padding and significant class imbalance through dataset stratification. Experimental results on a dataset of 283 samples demonstrate that the proposed model achieves 91.2% accuracy with balanced precision, recall, and F1-scores across both human and non-human classes. Despite dataset constraints, the multimodal approach demonstrates an approximately 8% accuracy improvement over single-modality baselines, validating the feasibility of complementary feature fusion. This work establishes a foundational framework for multimodal radar processing and provides insights for future development of human detection systems leveraging multiple data representations.},
+  corresponding = {true},
+  selected     = {true},
+  keywords     = {radar, human detection, multimodal fusion, CNN}
+}
+
+@inproceedings{kayser2026instructor,
+  title     = {Evaluating Instructor Effectiveness in Creative-Technology Education: A Machine Learning Approach with Longitudinal Data},
+  author    = {Kayser, S. M. Monowar and Rudra, Anindya and Chakraborty, Sayon and Sikder, Mridul},
+  booktitle = {Proceedings of the IEEE International Conference on Emerging Systems and Computing Innovation (ESCI 2026)},
+  year      = {2026},
+  doi       = {10.1109/ESCI68015.2026.11493344},
+  url       = {https://ieeexplore.ieee.org/document/11493344},
+  abstract  = {Instructor effectiveness in creative-technology education remains challenging to assess objectively due to the multidisciplinary nature of courses and reliance on subjective evaluation methods. This study presents a comprehensive analysis of instructor performance across eight course families using a novel longitudinal dataset of 755 student-course entries collected over five semesters (Fall 2023 to Summer 2025) from the Department of Multimedia and Creative Technology at Daffodil International University, Bangladesh. All courses were taught by a single instructor, eliminating inter-instructor variability. This study employed four machine learning algorithms: Random Forest, Support Vector Machine, Logistic Regression, and K-Nearest Neighbors validated through 5-fold cross-validation to predict student grades and identify high-impact assessment components. Results demonstrate that Random Forest achieves the highest accuracy for laboratory courses (61.43%), while SVM performs best for theory courses (51.25%). Feature importance analysis reveals that final examinations dominate laboratory predictions (34.41%), whereas theory courses exhibit balanced importance across continuous assessments (26.48%), finals (24.79%), and midterms (20.37%). Statistical analysis using ANOVA confirms significant performance variation across course families (F = 3.82, p = 0.0004) ranging from 55.2% to 65.5%. This work establishes benchmarks for educational data mining in creative technology disciplines and provides empirical foundations for data-driven pedagogical interventions and early warning systems.},
+  corresponding = {true},
+  keywords     = {educational data mining, instructor effectiveness, machine learning}
+}
+
+@inproceedings{sikder2026drone-bird,
+  title     = {Enhanced Perimeter Surveillance: A Radar-Optimized CNN for Reliable Drone-Bird Discrimination},
+  author    = {Sikder, Mridul and Chakraborty, Sayon and Rudra, Anindya and Dutta, Arjya},
+  booktitle = {Proceedings of the 4th IEEE International Conference on Knowledge Engineering and Communication Systems (ICKECS 2026)},
+  year      = {2026},
+  doi       = {10.1109/ICKECS70176.2026.11527746},
+  url       = {https://ieeexplore.ieee.org/document/11527746},
+  abstract  = {The increasing threat of unauthorized drones to critical infrastructure necessitates robust, all-weather detection systems, with radar being the preferred sensor. However, distinguishing drones from birds and other objects using radar micro-Doppler signatures remains a significant challenge, and existing methods from traditional signal processing to transfer learning with CNNs suffer from limited accuracy (70-91%) and domain mismatch. This study proposes a custom, lightweight Convolutional Neural Network (CNN) explicitly designed for radar micro-Doppler spectrograms. The architecture balances capacity with regularization to prevent overfitting on limited datasets and is trained from scratch to learn domain-specific features. The proposed model achieves 96% overall accuracy on a four-class dataset, demonstrates minimal overfitting (1.4% train-validation gap), and enables real-time inference at approximately 20 ms per image. This work provides a high-performance, computationally efficient solution for accurate aerial object classification in deployable radar surveillance systems.},
+  corresponding = {true},
+  keywords     = {drone detection, radar, CNN, perimeter surveillance}
+}
+
+@inproceedings{sikder2026landmine,
+  title     = {Physics-Informed Gradient Boosting for Landmine Detection: A Comparative Analysis with Deep Learning Approaches},
+  author    = {Sikder, Mridul and Das, Koustav and Chakraborty, Sayon and Dutta, Arjya},
+  booktitle = {Proceedings of the 4th IEEE International Conference on Knowledge Engineering and Communication Systems (ICKECS 2026)},
+  year      = {2026},
+  doi       = {10.1109/ICKECS70176.2026.11527755},
+  url       = {https://ieeexplore.ieee.org/document/11527755},
+  abstract  = {Landmines cause approximately 26,000 deaths each year and remain a critical humanitarian problem. This paper presents a physics-informed Gradient Boosting (GB) classifier for landmine detection using electromagnetic induction (EMI) on small, imbalanced datasets. Although a deep neural network (DNN) achieves 92.16% test accuracy, its overfitting behavior reveals problematic generalization dynamics (train-validation gap: 9.99%, validation-test discrepancy: -5.89%). The proposed GB model achieves 90.20% accuracy with superior 95% recall (vs. DNN's 90%), less overfitting (5.88% train-validation gap vs. DNN's 9.99%), and stable cross-validation performance (88.14% +/- 2.76%). Statistical tests confirm GB's stability advantage (McNemar test, p = 0.043), though DNN achieves marginally higher precision (97.14% vs. 92.68%). The physics-informed features (V2, V x H, exponential decay) demonstrate improved interpretability and discriminative power, as evidenced in ablation experiments with a 7.3% accuracy increase over raw features (p < 0.0125, Bonferroni-corrected). The proposed framework prioritizes safety-critical recall (95% vs. 90%) and generalization stability over marginal accuracy gains, suggesting that physics-informed ensemble methods can achieve competitive performance to deep neural networks on small datasets while maintaining better stability.},
+  corresponding = {true},
+  keywords     = {landmine detection, gradient boosting, physics-informed ML}
+}
+
+@inproceedings{sikder2026ddos-cloud,
+  title     = {Optimized Random Forest-Based Soft Computing Pipeline for Multi-Class DDoS Detection in Cloud Environments},
+  author    = {Sikder, Mridul and Mohanta, Sourav and Chakraborty, Sayon and Rudra, Anindya},
+  booktitle = {Proceedings of the 4th IEEE International Conference on Knowledge Engineering and Communication Systems (ICKECS 2026)},
+  year      = {2026},
+  doi       = {10.1109/ICKECS70176.2026.11527811},
+  url       = {https://ieeexplore.ieee.org/document/11527811},
+  abstract  = {Distributed Denial-of-Service (DDoS) attacks pose a severe threat to the reliability of online services by leveraging large botnets to overwhelm server and network resources. Traditional detection methods struggle to distinguish complex attack patterns, especially in multi-class scenarios. This paper proposes a systematic machine learning pipeline utilizing an optimized Random Forest classifier for robust multi-class DDoS detection. Using the BCCC-cPacket-Cloud-DDoS-2024 dataset comprising over 700,000 network flows and 324 features, the pipeline applies comprehensive data preprocessing, feature reduction, and hyperparameter tuning via GridSearchCV. The optimized model achieves 94.52% test accuracy and a weighted F1-score of 0.9415, demonstrating statistically significant improvement over the baseline configuration and competitive performance compared to existing Random Forest-based approaches. Feature importance analysis identifies 65 key features, enabling dimensionality reduction for deployment. Experimental results confirm high robustness (cross-validation standard deviation < 0.001), effective differentiation among Attack, Benign, and Suspicious traffic, and provide insights into handling class imbalance. These findings demonstrate the practical potential of a soft-computing-based machine learning pipeline for real-time, resource-aware DDoS defense in modern cloud and edge environments.},
+  corresponding = {true},
+  selected     = {true},
+  keywords     = {DDoS detection, Random Forest, cloud security}
+}
+
+@inproceedings{kayser2026archviz,
+  title     = {Predicting Student Performance in Architectural Visualization: A Random Forest Comparison of Core and Elective Student Groups},
+  author    = {Kayser, S. M. Monowar and Sikder, Mridul and Rudra, Anindya and Chakraborty, Sayon},
+  booktitle = {Proceedings of the 4th IEEE International Conference on Knowledge Engineering and Communication Systems (ICKECS 2026)},
+  year      = {2026},
+  doi       = {10.1109/ICKECS70176.2026.11527988},
+  url       = {https://ieeexplore.ieee.org/document/11527988},
+  abstract  = {This investigation examines whether student performance patterns in Architectural Visualization differ between core students (Multimedia and Creative Technology, MCT) for whom it is mandatory and elective students (Environmental Science and Disaster Management, ESDM) who self-select the course. Using a dataset of 65 students (37 MCT, 28 ESDM), department-wise Random Forest models were developed to identify key performance drivers. Cross-validated models (82.2% accuracy for ESDM, 59.3% for MCT, exceeding baseline by 2.3x and 2.4x) revealed distinct learning pathways: ESDM students rely more on continuous engagement (Attendance: 22.1% importance), while MCT students depend on major examinations (Final Exam: 17.8% importance), despite achieving statistically similar final outcomes (p = 0.605). This indicates students from different academic backgrounds achieve similar outcomes through distinct learning pathways. The analytical framework provides educators with insights for developing targeted pedagogical interventions for both core and elective student groups.},
+  corresponding = {true},
+  keywords     = {educational data mining, student performance, Random Forest}
+}
+
+@inproceedings{sikder2026brain-mri-vgg,
+  title     = {Explainable Brain Tumor Classification in MRI Using VGG19 Transfer Learning and Grad-CAM Visualization},
+  author    = {Sikder, Mridul and Chakraborty, Sayon and Sah, Himanshu Kumar and Rudra, Anindya},
+  booktitle = {Proceedings of the 4th IEEE International Conference on Knowledge Engineering and Communication Systems (ICKECS 2026)},
+  year      = {2026},
+  doi       = {10.1109/ICKECS70176.2026.11527683},
+  url       = {https://ieeexplore.ieee.org/document/11527683},
+  abstract  = {Brain tumor classification from MRI is critical for diagnosis but remains challenging due to visual complexity and class imbalance. This study presents a VGG19-based transfer learning framework for four-class classification (glioma, meningioma, pituitary tumor, no tumor) using 2,443 MRI scans. The pre-trained VGG19 convolutional base serves as a feature extractor with a custom classifier head for task-specific learning. Extensive data augmentation and class weighting improve generalization and address imbalance. Unlike prior work, this approach uniquely combines strategic layer freezing, comprehensive augmentation, and integrated Grad-CAM explainability. The model achieved 96% test accuracy (AUC: 0.99, p < 0.001) with 0.96 precision, 0.95 recall, and perfect recall (1.00) for glioma and pituitary tumors, with test performance exceeding validation accuracy, confirming robust generalization. Grad-CAM visualization confirms that the model focuses on clinically relevant regions. These results show strong potential as a reliable decision-support tool for radiologists.},
+  corresponding = {true},
+  keywords     = {brain tumor, MRI, transfer learning, Grad-CAM}
+}
+
+@inproceedings{sikder2026potato,
+  title     = {Field-Oriented Potato Disease Diagnosis: An Optimized EfficientNet-B0 Framework for Real-World Agricultural Deployment},
+  author    = {Sikder, Mridul and Kayser, S. M. Monowar and Rudra, Anindya and Chakraborty, Sayon},
+  booktitle = {Proceedings of the 4th IEEE International Conference on Knowledge Engineering and Communication Systems (ICKECS 2026)},
+  year      = {2026},
+  doi       = {10.1109/ICKECS70176.2026.11527584},
+  url       = {https://ieeexplore.ieee.org/document/11527584},
+  abstract  = {Potato crops face devastating 30-50% annual yield losses from diseases, threatening global food security. While deep learning shows promise, most systems fail in real-world conditions due to laboratory-centric development. This study develops an optimized EfficientNet-B0 framework achieving 83.19% accuracy across 7 disease categories in uncontrolled field environments, the broadest coverage validated in real agricultural settings. Trained on 3,076 field images from Indonesian farms, our approach incorporates strategic data augmentation and class-aware optimization to handle environmental variability and severe class imbalance. The model achieves 95.35% accuracy on bacterial infections and 90% nematode detection despite minimal training samples. Grad-CAM interpretability confirms pathologically relevant feature localization with 85% alignment to disease-specific pathology. Unlike previous field studies achieving 70-85% accuracy on 3-5 classes, this work establishes the first pathologically-verified potato disease classifier for practical farmer deployment.},
+  corresponding = {true},
+  keywords     = {plant disease, EfficientNet, agriculture, Grad-CAM}
+}
+
+@inproceedings{sikder2026radar-target,
+  title     = {Radar-Based Target Identification for Security Applications Using Hybrid Deep Learning},
+  author    = {Sikder, Mridul and Kayser, S. M. Monowar and Baral, Dipan and Dutta, Arjya},
+  booktitle = {Proceedings of the 3rd International Conference on Trends in Engineering Systems and Technologies (ICTEST 2026)},
+  year      = {2026},
+  doi       = {10.1109/ICTEST69239.2026.11722690},
+  url       = {https://ieeexplore.ieee.org/document/11722690},
+  abstract  = {This paper proposes a hybrid CNN-XGBoost architecture for automatic target recognition using range-Doppler radar imagery. The CNN extracts discriminative 64-dimensional features from raw radar data, which XGBoost then classifies, leveraging deep feature learning with gradient-boosted decision trees. Evaluated on the RAD-DAR dataset (17,485 samples of cars, drones, and people), the hybrid achieves 97.6% +/- 0.2% stratified cross-validation accuracy and 94.17% test accuracy. While the standalone CNN reaches 94.62% test accuracy, the hybrid provides superior cross-validation consistency, built-in regularization, and interpretable feature importance, and it outperforms the standalone XGBoost (93.2%). Ablation study quantifies key gains: CNN features (+1.5%), dropout (+1.56%), and batch normalization (+0.82%). Comparison with ten state-of-the-art methods demonstrates competitive performance, while the high cross-validation accuracy establishes a strong, reproducible benchmark on the RAD-DAR dataset. Feature importance analysis confirms Doppler signatures are most discriminative, validating physical interpretability. The hybrid offers a practical solution for radar-based surveillance and security applications.},
+  corresponding = {true},
+  selected     = {true},
+  keywords     = {radar, target recognition, CNN, XGBoost}
+}
+
+@inproceedings{sikder2026missile,
+  title     = {Passive Missile Detection and Threat Classification in Solar Blind UV Imagery Using Deep Learning},
+  author    = {Sikder, Mridul and Chakraborty, Sayon and Baral, Dipan and Dutta, Arjya},
+  booktitle = {Proceedings of the 3rd International Conference on Trends in Engineering Systems and Technologies (ICTEST 2026)},
+  year      = {2026},
+  doi       = {10.1109/ICTEST69239.2026.11722669},
+  url       = {https://ieeexplore.ieee.org/document/11722669},
+  abstract  = {Passive missiles (MANPADS, SRAAMs) evade radar detection, while infrared-based warning systems suffer from high false alarm rates due to background clutter and atmospheric interference. This paper presents a deep learning approach for detecting and classifying missile threats using Solar Blind Ultraviolet (SBUV) imagery, where ozone absorption creates inherently low background noise. Using YOLOv5m trained on a simulated SBUV missile plume dataset (2,150 labeled images spanning missile, threatening, and no-missile classes), the model achieves exceptional performance: 0.993 recall, 0.914 precision, and 0.975 mAP50 across 874 validation instances. Critically, it provides integrated threat classification with 0.995 mAP50 for threatening trajectories, a capability absent from prior work. Comparison with the original dataset implementation shows an 11.6% absolute improvement in recall. Ablation studies confirm YOLOv5m (20.8M parameters) surpasses the nano variant (1.76M parameters), achieving 1.2% higher recall and 3.3% higher mAP50-95, validating the benefit of added model capacity for this safety-critical task. GPU inference achieves 45 FPS, meeting real-time airborne requirements. These results demonstrate that combining SBUV imaging with optimized YOLOv5 training enables near-perfect missile detection reliability for safety-of-life applications, while establishing a foundation for future validation with real sensor data.},
+  corresponding = {true},
+  keywords     = {missile detection, YOLOv5, SBUV imagery, safety-critical AI}
+}
+
+@inproceedings{sikder2026lung-cancer,
+  title     = {Explainable Hybrid CNN Ensemble for Multi-Class Lung Cancer Classification from CT Images},
+  author    = {Sikder, Mridul and Kayser, S. M. Monowar and Dutta, Arjya and Baral, Dipan},
+  booktitle = {Proceedings of the 3rd International Conference on Trends in Engineering Systems and Technologies (ICTEST 2026)},
+  year      = {2026},
+  doi       = {10.1109/ICTEST69239.2026.11722893},
+  url       = {https://ieeexplore.ieee.org/document/11722893},
+  abstract  = {Lung cancer is the leading cause of cancer-related death worldwide, and accurate histological subtyping of Non-Small Cell Lung Cancer (NSCLC) is essential for personalised therapy. Current CT interpretation is subjective, and existing deep learning models often lack multi-class discrimination and transparency. This study proposes an explainable hybrid ensemble that integrates ResNet50, EfficientNetB3, and DenseNet121 via parallel fusion for four-class classification (adenocarcinoma, large cell carcinoma, squamous cell carcinoma, normal). Using a curated, expert-validated dataset of 900 CT images, this research employs aggressive augmentation, class-weighted loss, and stratified 5-fold cross-validation. The model achieves 89.21% test accuracy (AUC 0.9801), with per-class recall of 96% for large cell and squamous cell carcinomas. Grad-CAM visualisations confirm attention on clinically relevant regions. This work bridges the gap between high-performance ensemble learning and clinical interpretability for NSCLC subtyping.},
+  corresponding = {true},
+  keywords     = {lung cancer, CT images, CNN ensemble, Grad-CAM}
+}
+
+@inproceedings{sikder2026brain-mri-densenet,
+  title     = {Regularized CNN with Grad-CAM for Interpretable Multi-Class Brain Tumor MRI Classification},
+  author    = {Sikder, Mridul and Kayser, S. M. Monowar and Dutta, Arjya and Baral, Dipan},
+  booktitle = {Proceedings of the 3rd International Conference on Trends in Engineering Systems and Technologies (ICTEST 2026)},
+  year      = {2026},
+  doi       = {10.1109/ICTEST69239.2026.11722910},
+  url       = {https://ieeexplore.ieee.org/document/11722910},
+  abstract  = {Brain tumor classification from MRI is a critical task in computer-aided diagnosis. Existing deep learning models frequently suffer from overfitting, limited interpretability, and insufficiently rigorous evaluation via cross-validation. This study presents a robust and interpretable framework based on a fine-tuned DenseNet201 architecture integrated with Gradient-weighted Class Activation Mapping (Grad-CAM). A carefully regularized classifier head incorporating dropout, L2 regularization, batch normalization, and class-weighting effectively addresses class imbalance. On a four-class brain tumor MRI dataset (glioma, meningioma, pituitary, no tumor), the model achieves 93.90% test accuracy, 94.56% precision, 93.90% recall, and 93.88% F1-score. Stratified 5-fold cross-validation yields a mean accuracy of 96.64% +/- 1.25%. A systematic ablation study quantifies the contribution of each regularization component, showing performance degradation of up to 13.30% when both dropout and L2 regularization are removed. Grad-CAM heatmaps visually confirm that the model focuses on clinically relevant regions such as the tumor core, peritumoral edema, and dural tail. The proposed framework combines strong cross-validated performance, systematic analysis of regularization choices, and visual explanations that align with radiological features, supporting its potential as a reliable tool for clinical decision support.},
+  corresponding = {true},
+  keywords     = {brain tumor, MRI, DenseNet, Grad-CAM, interpretability}
+}
+
+@inproceedings{sikder2026border-surveillance,
+  title     = {Border Surveillance with Radar-Based Suspicious Activity Recognition via Transfer Learning},
+  author    = {Sikder, Mridul and Sarkar, Amlan and Khan, Kamrul Kader Mehadi and Dev, Kumar Madhurjha},
+  booktitle = {Proceedings of the International Conference on Technology, Engineering, Management for Societal Impact using Marketing, Entrepreneurship and Talent (TEMSMET 2026)},
+  year      = {2026},
+  abstract  = {For defense and surveillance applications, the ability of radar to be robust to light and weather makes it very important for human activity recognition. Traditional approaches, however, tend to be based on shallow custom networks or frozen transfer learning that are not generalizable and accurate. This paper suggests a systematic fine-tuning scheme based on a VGG16 network pre-trained on ImageNet for the classification of radar micro-Doppler spectrograms. When applied to 3,780 spectrograms of six suspicious activities in the DIAT-muRadHAR dataset, the proposed model outperforms previous approaches on the same benchmark by up to 1.4% in test accuracy and by 5-fold in the cross-validation data, achieving 96% test accuracy and 96.11% +/- 0.61% in the cross-validation data. A comprehensive ablation study is performed to quantify the effects of fine-tuning the depth (+70.9% gain over the frozen baseline), data augmentation (+1.91%) and dropout regularization. The overfitting analysis confirms strong generalization with a train-test gap of 0.61%, validated with a rigorous analysis. The results prove that well-tuned deep networks are reliable and perform threat detection for security applications in real-time.},
+  status       = {Accepted},
+  corresponding = {true},
+  keywords     = {radar, human activity recognition, transfer learning, surveillance}
+}
+
+@inproceedings{sikder2026fraud-calls,
+  title     = {Identifying Fraudulent Phone Calls Using Random Forest and Audio Signal Processing},
+  author    = {Sikder, Mridul and Sarkar, Amlan and Dev, Kumar Madhurjha},
+  booktitle = {Proceedings of the International Conference on Technology, Engineering, Management for Societal Impact using Marketing, Entrepreneurship and Talent (TEMSMET 2026)},
+  year      = {2026},
+  abstract  = {Telecommunication fraud, especially voice phishing and spam calls, costs billions of dollars each year and is a major security concern around the globe. Time-consuming rule-based detection systems are ineffective at keeping up with the changing nature of fraud, and current machine-learning solutions tend to be based on a narrow range of features or are opaque. In this paper, a strong and explainable fraud call detection model using Random Forest (RF) is proposed. This study selects 116 acoustic features from a set of 5,925 audio recordings of which 10.8% are fraudulent, such as MFCCs, spectral descriptors, chroma, and mel-spectrogram components. To overcome a large class imbalance SMOTE is used, and 200 estimators are used for RF. The proposed model attains 99.0% accuracy, 99% precision and recall value for both classes, while the ROC-AUC value is nearly 0.999 in the test set. MFCC coefficients are the most important features, consistent with the observation of cepstral characteristics being the most important discriminators, according to feature importance analysis. The proposed approach also achieves better performance than previous methods based on metadata or shallow features and is interpretable, enabling it to be deployed in real time in carrier networks and mobile devices. The framework also has enormous societal benefits, providing for warning systems that shield vulnerable populations and minimise financial losses. Future research will highlight real-time deployment, multilingual evaluation and temporal dynamics integration.},
+  status       = {Accepted},
+  corresponding = {true},
+  keywords     = {fraud detection, Random Forest, audio signal processing}
+}
+
+@inproceedings{sikder2026bone-fracture-xray,
+  title     = {Explainable Deep Learning for Bone Fracture Diagnosis in X-Ray Scans},
+  author    = {Sikder, Mridul and Baral, Dipan and Sarkar, Amlan and Chakraborty, Sayon},
+  booktitle = {Proceedings of the International Conference on Technology, Engineering, Management for Societal Impact using Marketing, Entrepreneurship and Talent (TEMSMET 2026)},
+  year      = {2026},
+  abstract  = {Bone fractures are among the most common traumatic injuries, yet their detection on radiographs remains error-prone, with misinterpretation rates of 5-10% in emergency settings. While deep learning has shown promise for fracture classification, existing approaches often lack rigorous generalization testing, interpretability, and systematic justification of architectural choices. This paper presents an optimized convolutional neural network (CNN) that addresses these gaps through a compact four-stage architecture with batch normalization and dropout regularization, trained and validated on 10,580 X-ray images from the Fracture Multi-Region dataset. The model achieves 97.43% test accuracy and a balanced macro-averaged F1-score of 0.97, with a recall of 0.98 for the fractured class. A 5-fold stratified cross-validation yields a mean accuracy of 99.38% and an exceptionally low standard deviation of +/-0.17%, confirming robust generalization. An ablation study quantifies the individual contributions of batch normalization, dropout, convolutional depth, and dense layer size, with batch normalization identified as the most critical component. Grad-CAM visualizations further demonstrate that the model consistently focuses on clinically relevant fracture lines and cortical irregularities, enhancing interpretability and trust. The proposed framework offers a highly accurate, stable, and explainable solution for fracture screening, with potential to assist radiologists in reducing diagnostic errors and improving patient outcomes.},
+  status       = {Accepted},
+  corresponding = {true},
+  keywords     = {bone fracture, X-ray, CNN, Grad-CAM}
+}
+
+@inproceedings{sikder2026corn-leaf,
+  title     = {Trustworthy Automated Classification of Corn Leaf Diseases Using Deep Learning},
+  author    = {Sikder, Mridul and Baral, Dipan and Chakraborty, Sayon and Sarkar, Amlan},
+  booktitle = {Proceedings of the International Conference on Technology, Engineering, Management for Societal Impact using Marketing, Entrepreneurship and Talent (TEMSMET 2026)},
+  year      = {2026},
+  abstract  = {Early and accurate diagnosis of corn leaf diseases is essential for global food security, but many current deep learning methods are lacking in robust testing, systematic ablation and interpretability. A fine-tuned ResNet-50 convolutional neural network is introduced in this paper as a strong and interpretable solution for four main types of corn diseases: Blight, Common Rust, Gray Leaf Spot and Healthy. To leverage ImageNet pre-trained weights, a lot of data augmentation such as random flipping, rotation and color jitter is applied and a step decay learning rate schedule is used. A mean accuracy of 96.73% +/- 0.69% and a macro F1-score of 0.9584 +/- 0.0078 are obtained in the stratified 5-fold cross-validation protocol, which demonstrates robust generalization capabilities. The model achieves 97.61% overall accuracy on a held-out test set of 838 images with F1-scores of 0.95 and above for all classes, including the minority Gray Leaf Spot class with F1 score of 0.92. The ablation study quantifies the key role of transfer learning (largest drop without it) and data augmentation. Grad-CAM visualizations confirm that predictions are made from pathologically relevant regions and not background noise. The proposed framework outperforms seven recent methods, sets a new state-of-the-art in corn leaf disease classification, and guarantees transparency and reliability that are necessary for practical implementation in agriculture.},
+  status       = {Accepted},
+  corresponding = {true},
+  keywords     = {plant disease, ResNet-50, agriculture, Grad-CAM}
+}
+
+@inproceedings{sikder2026malaria,
+  title     = {A Deployable Deep Learning Approach for Rapid and Accurate Malaria Parasite Detection},
+  author    = {Sikder, Mridul and Sarkar, Amlan and Baral, Dipan and Chakraborty, Sayon},
+  booktitle = {Proceedings of the International Conference on Technology, Engineering, Management for Societal Impact using Marketing, Entrepreneurship and Talent (TEMSMET 2026)},
+  year      = {2026},
+  abstract  = {Although many strides have been taken over the years, malaria still remains a major health problem in the world. Manual microscopy is time-consuming and requires expertise and automation of AI-based screening is required. In this paper the authors suggest a lightweight framework based on deep learning for the binary classification of a thin blood smear image (parasitized vs. uninfected) employing transfer learning with a MobileNetV2 model. The training is carried out in two phases. First, convolutional features are frozen to be trained only as a classification head. Second, the last 30 layers are unfrozen, and fine-tuned with a very small learning rate, to accommodate the morphology of malaria. The post-training decision threshold optimization further optimizes the sensitivity and specificity. In the first transfer learning stage, the accuracy of the model was 86% with a parasitized recall of 0.75 in the public Malaria Detection dataset. Just a slight improvement in accuracy (91.05% with a recall of 0.87). The threshold used at 0.55 resulted in 91.37% accuracy, which is higher than some of the previous techniques. The final model is very compact (2.26 million parameters), and is suitable for mobile and point-of-care deployment in resource-limited settings. The good level of confidence on test samples also confirms the reliability of the framework for swift and accurate malaria screening.},
+  status       = {Accepted},
+  corresponding = {true},
+  keywords     = {malaria detection, MobileNetV2, medical imaging, edge AI}
+}
+
+@inproceedings{sikder2026breast-mri,
+  title     = {Hybrid Transfer Learning and Machine Learning for Breast Cancer Detection in MRI Scans},
+  author    = {Sikder, Mridul and Sarkar, Amlan and Paul, Moumita and Paul, Joy},
+  booktitle = {Proceedings of the 2nd International Conference on Electronics, Computing, Communication and Networking Automation Technologies (ICECCNT 2026)},
+  year      = {2026},
+  abstract  = {Breast cancer is a leading cause of cancer-related death in women, and early detection from medical images remains challenging due to subjective interpretation. This paper presents a hybrid framework that integrates a fine-tuned MobileNetV2 feature extractor with a Support Vector Machine (SVM) classifier for binary classification of breast MRI scans (Healthy vs. Sick). The model is evaluated on a public dataset of 1480 images with a held-out test set of 217 images. The proposed method achieves 97.70% accuracy and an AUC of 0.9981, substantially outperforming the end-to-end fine-tuned MobileNetV2 baseline (88.94% accuracy, 0.9426 AUC). Ablation studies confirm the benefit of fine-tuning over frozen features or raw pixels. The hybrid ensemble reduces to the SVM alone, indicating that deep features plus a classical classifier are sufficient for near-perfect discrimination. Grad-CAM visualizations demonstrate clinically relevant focus. The proposed approach sets a new state-of-the-art on this task and offers a robust, interpretable solution for automated breast cancer screening.},
+  status       = {Accepted},
+  corresponding = {true},
+  keywords     = {breast cancer, MRI, transfer learning, SVM}
+}
+
+@inproceedings{sikder2026sar-ship-ur,
+  title     = {Maritime Domain Awareness with Deep Learning: Ship Detection in SAR Data},
+  author    = {Sikder, Mridul and Sarkar, Amlan and Dev, Kumar Madhurjha and Khan, Kamrul Kader Mehadi},
+  booktitle = {Proceedings of the 5th IEEE International Conference on Knowledge Engineering and Communication Systems (ICKECS 2027)},
+  year      = {2027},
+  status       = {Under Review},
+  corresponding = {true},
+  keywords     = {SAR imagery, ship detection, maritime surveillance}
+}
+
+@inproceedings{sikder2026air-pollution-ur,
+  title     = {Global Air Pollution Forecast: Identifying the Most Polluted Countries in 2026},
+  author    = {Sikder, Mridul and Pranto, Rifat Sikder and Islam, Md. Jihadul and Mahmud, SM Tarek},
+  booktitle = {Proceedings of the 5th IEEE International Conference on Knowledge Engineering and Communication Systems (ICKECS 2027)},
+  year      = {2027},
+  status       = {Under Review},
+  corresponding = {true},
+  keywords     = {air quality, time-series forecasting, environmental AI}
+}
+
+@inproceedings{sikder2026iot-ddos-ur,
+  title     = {A Heterogeneous Stacking Ensemble for DDoS Detection in IoT Networks},
+  author    = {Sikder, Mridul and Sah, Himanshu Kumar and Jha, Prashant Kumar and Pranto, Rifat Sikder},
+  booktitle = {Proceedings of the 5th IEEE International Conference on Knowledge Engineering and Communication Systems (ICKECS 2027)},
+  year      = {2027},
+  status       = {Under Review},
+  corresponding = {true},
+  keywords     = {DDoS detection, ensemble learning, IoT security}
+}
+
+@dataset{sikder2026ocular,
+  title   = {Ocular Image Dataset for Eye Disease Classification and Screening Research},
+  author  = {Sikder, Mridul},
+  year    = {2026},
+  url     = {https://zenodo.org/records/18250149},
+  abstract = {This dataset is designed for eye disease classification and research purposes. It contains labeled ocular images representing five clinically relevant categories: Cataract, Conjunctivitis, Eyelid Disorders, Uveitis, and Normal (healthy eyes). The dataset aims to support research in computer aided diagnosis, medical image analysis, and artificial intelligence based ophthalmic applications. It is suitable for academic research, algorithm development, benchmarking, and educational use, as well as exploratory studies relevant to the medical and healthcare domain.},
+  keywords = {ocular images, eye disease, medical imaging, dataset}
+}
+
+@dataset{sikder2025chest-ct,
+  title   = {Chest Cancer CT Image Dataset for Deep Learning Classification},
+  author  = {Sikder, Mridul},
+  year    = {2025},
+  url     = {https://zenodo.org/records/17848357},
+  abstract = {This dataset contains chest CT images categorized into four clinical classes: Adenocarcinoma (326 images), Large Cell Carcinoma (163 images), Squamous Cell Carcinoma (252 images), and Normal (159 images). All images were collected from a collaborating hospital and represent real clinical cases. No synthetic or artificially generated data was included. The images were reviewed by a radiologist, an oncologist, and a pulmonary specialist to ensure correct labeling and clinical validity. All data were fully anonymized by the hospital before being shared with the researcher. No personal or sensitive patient information was accessed or stored at any stage. The dataset consists entirely of secondary anonymized clinical images, and formal ethical approval was not required for this work.},
+  keywords = {chest CT, lung cancer, medical imaging, dataset}
+}

@@ -1,0 +1,39 @@
+# ============================================================
+# SITE CONFIGURATION - edit this file to update your whole site.
+# This is the ONLY file you need to touch for identity changes.
+# ============================================================
+
+name = "Mridul Sikder"
+title = "Machine Learning Researcher"
+institution = "Daffodil International University, Bangladesh"
+department = "National Institute of Technology Durgapur, India"
+location = "Dhaka, Bangladesh"
+email = "mridulsikder15@gmail.com"
+phone = "+8801784298751"
+whatsapp = "+8801784298751"
+photo = "/headshot.jpeg"
+tagline = "I build machine learning systems that are accurate, interpretable, and useful in the real world."
+bio_short = "I am a researcher at Daffodil International University, Bangladesh, and an alumnus of the National Institute of Technology Durgapur, India. My work focuses on machine learning, data-driven discovery, and tools that make complex data understandable."
+bio_paragraphs = [
+  "Born in Dhaka, Bangladesh, I completed my Secondary and Higher Secondary Education under the Dhaka Education Board with excellent results. I then pursued my Bachelor of Technology in Computer Science and Engineering at the National Institute of Technology (NIT) Durgapur, India.",
+  "My core research interests span Machine Learning, Deep Learning, and Computer Vision. I have conducted extensive research applying these technologies across diverse, high-impact domains, including Defense AI, Healthcare (medical image analysis), Agriculture (agri-tech), and Educational Data Mining. Alongside my research, I possess strong expertise in software development, intelligent system design, and the implementation of real-time systems.",
+]
+teaching_philosophy = "Good teaching is not the transfer of facts but the design of experiences in which students discover how to think. I believe every student can do rigorous work, and my job is to build the scaffolds (projects, feedback loops, and intellectual community) that let them do it."
+accent_color = "#2f5d8a"
+motion_intensity = "moderate" # "subtle" | "moderate" | "expressive"
+
+[links]
+google_scholar = "https://scholar.google.com/citations?user=1DXjaTkAAAAJ&hl=en&authuser=3"
+orcid = "https://orcid.org/0009-0002-3807-8754"
+researchgate = ""
+linkedin = "https://www.linkedin.com/in/mridul-sikder-bd7979/"
+github = "https://github.com/mridulk-47"
+lab_site = ""
+instagram = ""
+cv_pdf = "/cv.pdf"
+
+[metrics]
+h_index = 0
+citations = 0
+i10 = 0
+funded_projects = 0

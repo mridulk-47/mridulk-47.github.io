@@ -1,0 +1,34 @@
+[
+  {
+    "id": "best-paper-ickeccs",
+    "title": "Best Paper Award",
+    "organization": "4th International Conference on Knowledge Engineering and Communication Systems (ICKECS)",
+    "year": 2026,
+    "category": "Publication",
+    "description": "Awarded for the paper \"Optimized Random Forest for Multi-Class DDoS Detection in Cloud Environments\" (Paper ID: 1462)."
+  },
+  {
+    "id": "ar-atelier-hackathon",
+    "title": "Hackathon Achievement",
+    "organization": "NIT Durgapur",
+    "year": 2023,
+    "category": "Hackathon",
+    "description": "Secured 2nd Position at the AR Atelier Hackathon for developing an interactive emotion detection web application using HTML, CSS, JavaScript, and Python."
+  },
+  {
+    "id": "iccr-scholarship",
+    "title": "ICCR Scholarship",
+    "organization": "Government of India",
+    "year": 2021,
+    "category": "Scholarship",
+    "description": "Awarded a fully funded 4-year scholarship to pursue a B.Tech in Computer Science and Engineering at NIT Durgapur."
+  },
+  {
+    "id": "essay-competition",
+    "title": "Essay Writing Competition",
+    "organization": "National Ideal School",
+    "year": 2018,
+    "category": "Academic",
+    "description": "Secured 2nd Position in a national-level essay writing competition."
+  }
+]

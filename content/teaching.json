@@ -1,0 +1,20 @@
+[
+  {
+    "id": "cs198-mentorship",
+    "course": "CS 198: Independent Study",
+    "level": "Undergraduate",
+    "institution": "CSE Student Society, NIT Durgapur",
+    "year": "2024-2025",
+    "role": "Mentor",
+    "description": "Provided one-on-one research mentorship for undergraduates, guiding them to conduct independent research and successfully publish first-author workshop papers."
+  },
+  {
+    "id": "cs237-discrete",
+    "course": "CS 237: Discrete Mathematics",
+    "level": "Undergraduate",
+    "institution": "CSE Student Society, NIT Durgapur",
+    "year": "2023–2024",
+    "role": "Instructor",
+    "description": "Interdisciplinary course co-instructed alongside the Applied Mechanics and Electrical Engineering departments. Designed to provide cross-disciplinary foundations, allowing students from these departments to enroll as a departmental elective."
+  }
+]

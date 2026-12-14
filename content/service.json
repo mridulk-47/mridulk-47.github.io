@@ -1,0 +1,119 @@
+[
+  {
+    "id": "autocom-t1",
+    "role": "Reviewer",
+    "organization": "AutoCom 2026, Track 1: Intelligent Systems",
+    "details": null,
+    "year_start": "Jun 2026",
+    "year_end": "Oct 2026",
+    "category": "Program Committee"
+  },
+  {
+    "id": "autocom-t3",
+    "role": "Reviewer",
+    "organization": "AutoCom 2026, Track 3: Security",
+    "details": null,
+    "year_start": "Jun 2026",
+    "year_end": "Oct 2026",
+    "category": "Program Committee"
+  },
+  {
+    "id": "cmc-initial",
+    "role": "Peer Reviewer, Initial Manuscript Evaluation",
+    "organization": "Current Medicinal Chemistry",
+    "details": null,
+    "year_start": "Feb 2026",
+    "year_end": "May 2026",
+    "category": "Journal Review"
+  },
+  {
+    "id": "cmc-revised",
+    "role": "Peer Reviewer, Revised Manuscript Evaluation",
+    "organization": "Current Medicinal Chemistry",
+    "details": null,
+    "year_start": "Feb 2026",
+    "year_end": "May 2026",
+    "category": "Journal Review"
+  },
+  {
+    "id": "wccg-reviewer",
+    "role": "Reviewer",
+    "organization": "World Conference on Cognitive Computing and Generative AI (WCCG 2026)",
+    "details": "Track: AI, Machine Learning & Deep Cognitive Systems",
+    "year_start": "Nov 2026",
+    "year_end": null,
+    "category": "Conference Review"
+  },
+  {
+    "id": "treasurer-cse",
+    "role": "Treasurer",
+    "organization": "CSE Student Society, NIT Durgapur",
+    "details": null,
+    "year_start": 2025,
+    "year_end": 2025,
+    "category": "University Service"
+  },
+  {
+    "id": "core-committee-recstacy",
+    "role": "Core Committee Member (Gymkhana)",
+    "organization": "Recstacy, NIT Durgapur",
+    "details": null,
+    "year_start": "Feb 2025",
+    "year_end": "Feb 2025",
+    "category": "University Service"
+  },
+  {
+    "id": "coordinator-gymkhana",
+    "role": "Coordinator, Academic Affairs",
+    "organization": "Gymkhana NIT Durgapur",
+    "details": null,
+    "year_start": 2024,
+    "year_end": 2025,
+    "category": "University Service"
+  },
+  {
+    "id": "head-ops-thinkindia",
+    "role": "Head of Operations",
+    "organization": "Think India NIT Durgapur",
+    "details": null,
+    "year_start": 2023,
+    "year_end": 2024,
+    "category": "University Service"
+  },
+  {
+    "id": "hall-secretary",
+    "role": "Hall Secretary",
+    "organization": "Hall 12, A.P.J. Abdul Kalam International Hostel, NIT Durgapur",
+    "details": null,
+    "year_start": 2022,
+    "year_end": 2025,
+    "category": "University Service"
+  },
+  {
+    "id": "conf-tetci-2026",
+    "role": "Presenter",
+    "organization": "5th IEEE International Conference on Technology, Engineering, Management for Societal Impact, Symbiosis International (Deemed University), Hyderabad",
+    "details": null,
+    "year_start": "29–30 Oct 2026",
+    "year_end": "29–30 Oct 2026",
+    "category": "Conference Presentations"
+  },
+  {
+    "id": "conf-electronics-2026",
+    "role": "Presenter",
+    "organization": "2nd International Conference on Electronics and Computing, Communication, Networking and Automation Technologies, D. Y. Patil College of Engineering, Pune",
+    "details": null,
+    "year_start": "3 Sep 2026",
+    "year_end": "3 Sep 2026",
+    "category": "Conference Presentations"
+  },
+  {
+    "id": "conf-keccs-2026",
+    "role": "Presenter",
+    "organization": "4th IEEE International Conference on Knowledge Engineering and Communication Systems, SJC Institute of Technology",
+    "details": null,
+    "year_start": "24–25 Apr 2026",
+    "year_end": "24–25 Apr 2026",
+    "category": "Conference Presentations"
+  }
+]

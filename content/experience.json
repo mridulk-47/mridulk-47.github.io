@@ -1,0 +1,22 @@
+[
+  {
+    "id": "exp-diamond-art-press",
+    "role": "Production Unit Management Intern",
+    "organization": "Diamond Art Press Pvt. Ltd. (A news agency)",
+    "location": "Kolkata, India",
+    "year_start": "May 2024",
+    "year_end": "July 2024",
+    "description": "Worked with journalists to create datasets on crime, student success, drug addiction, and accident rates. Applied Random Forest and XGBoost achieving 85-92% accuracy, and LSTM models reaching 95% accuracy. Improved prediction errors by 20-35% using cross-validation and MAE metrics.",
+    "type": "Intern"
+  },
+  {
+    "id": "exp-iqra-tuition",
+    "role": "Tuition Teacher",
+    "organization": "IQRA Academic & Admission Care Coaching Center",
+    "location": "Dhaka, Bangladesh",
+    "year_start": 2018,
+    "year_end": 2019,
+    "description": "Taught Science and Mathematics to JSC and SSC students at a well-known coaching center in Banasree.",
+    "type": "Work"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "interpretable-ml",
+    "title": "Interpretable & Trustworthy ML",
+    "summary": "Developed predictive models to classify users as \"At-Risk\" or \"Resilient\" regarding their mental well-being. Prioritized model transparency by extracting feature importance and interpreting logistic regression coefficients to understand behavioral drivers, while carefully addressing multicollinearity and reverse causality.",
+    "keywords": ["Explainable AI", "Feature Importance", "Classification", "Logistic Regression"]
+  },
+  {
+    "id": "behavioral-mental-health",
+    "title": "Behavioral & Mental Health Analytics",
+    "summary": "Analyzed cross-sectional survey data from 851 Generation Z respondents to discover the cognitive and behavioral pathways of digital distress. Applied Random Forest and XGBoost to identify the most significant predictors of negative mental-health impact, such as sleep disruption, social comparison, and catastrophizing.",
+    "keywords": ["Mental Health", "Predictive Modeling", "Gen Z", "Random Forest"]
+  },
+  {
+    "id": "human-centered-ai",
+    "title": "Human-Centered & Responsible AI",
+    "summary": "Built an interactive, accessible predictive application that translates complex ML models into an easy-to-use interface for educators and stakeholders. Designed with strict ethical safeguards, ensuring the tool serves as an educational aid rather than a clinical diagnostic device, keeping human judgment in control.",
+    "keywords": ["Human-AI Interaction", "Responsible AI", "Deployment", "Digital Literacy"]
+  },
+  {
+    "id": "ddos-detection",
+    "title": "Machine Learning-Based DDoS Detection Framework",
+    "summary": "Developed a robust cybersecurity framework to detect Distributed Denial of Service (DDoS) attacks in cloud environments. Engineered a pipeline to process high-dimensional network traffic data, applying correlation analysis to eliminate redundant features. Benchmarked four machine learning models, achieving a peak 96% detection accuracy with Random Forest. The system provides a scalable, proactive defense mechanism against evolving cyber threats, moving beyond outdated signature-based methods.",
+    "keywords": ["Machine Learning", "Cybersecurity", "Threat Detection", "Cloud Security"]
+  },
+  {
+    "id": "missile-detection",
+    "title": "Safety-Critical AI for Passive Missile Detection",
+    "summary": "Engineered a deep learning framework using YOLOv5 to detect and classify passive missile threats in Solar Blind Ultraviolet (SBUV) imagery. Achieved near-perfect recall (0.993) and real-time performance (45 FPS), providing a highly reliable, low-false-alarm solution for aircraft self-protection. Integrated simultaneous threat classification to optimize countermeasure deployment, while delivering lightweight model variants for edge deployment on resource-constrained hardware.",
+    "keywords": ["Passive Missile Detection", "Computer Vision", "Safety-Critical AI", "Aerospace Tech", "Real-Time Detection"]
+  },
+  {
+    "id": "sar-ship-detection",
+    "title": "Maritime Domain Awareness with Deep Learning: Ship Detection in SAR Data",
+    "summary": "Developed a lightweight three-class CNN for fine-grained discrimination in SAR imagery, distinguishing true ships from false positives and sea clutter. Achieved 99.74% test accuracy and macro F1-score of 0.9967 with only 1.32M parameters, validated via 5-fold stratified cross-validation (99.63% ± 0.20%). Introduced class-weighted loss to address severe dataset imbalance and applied GradCAM for interpretable decision visualization. This work advances beyond binary ship/non-ship classification to an operationally realistic three-class framework, providing a practical, low-false-alarm solution for maritime surveillance.",
+    "keywords": ["Maritime Domain Awareness", "SAR Imagery", "Defense & Security AI", "Explainable AI", "Real-Time Detection"]
+  },
+  {
+    "id": "air-pollution-forecast",
+    "title": "Global Air Pollution Forecast: Identifying the Most Polluted Countries in 2026",
+    "summary": "Engineered a hybrid machine learning and time-series framework to forecast global air quality using a large-scale dataset of 331,920 city-month observations from 24 countries (2014-2025), integrating 12 pollutants, meteorological variables, and socio-environmental indicators. Achieved state-of-the-art predictive performance with a Random Forest regressor (R² = 0.982, MAE = 3.93), outperforming prior single-city and single-country studies. Applied SARIMA for global trend modeling and Holt-Winters exponential smoothing for country-level 2026 projections, identifying Bangladesh as the most polluted nation (mean AQI 193.2). Provided a scalable, evidence-based framework for air quality management and early warning systems, with PM₂.₅ identified as the dominant predictor (r = 0.91).",
+    "keywords": ["Air Quality Forecasting", "Environmental AI", "Time-Series Analysis", "Random Forest", "Cross-Country Analysis", "Public Health"]
+  },
+  {
+    "id": "iot-security",
+    "title": "Trustworthy & Lightweight IoT Security",
+    "summary": "Developed a two-level stacking ensemble combining Random Forest, XGBoost, and LSTMs to detect Distributed Denial of Service (DDoS) attacks in resource-constrained IoT networks. Achieving 99.39% accuracy and a near-perfect 0.9999 ROC-AUC, the architecture uses a dedicated Logistic Regression meta-learner that ensures robustness even if a base model underperforms. Designed for edge deployment without requiring heavyweight cloud compute, this research democratizes enterprise-grade, interpretable security for modest gateway hardware.",
+    "keywords": ["Ensemble Learning", "IoT Security", "Edge AI", "Intrusion Detection"]
+  },
+  {
+    "id": "bone-fracture-detection",
+    "title": "Human-Centered & Responsible AI for Bone Fracture Detection",
+    "summary": "Developed a highly accurate and robust Convolutional Neural Network (CNN) for bone fracture detection in X-ray scans, achieving a 99.38% mean accuracy across 5-fold cross-validation. Prioritized clinical trust by integrating Grad-CAM visualizations, ensuring the model's decisions are grounded in clinically relevant anatomical features for bone fracture diagnosis rather than spurious correlations. Designed as a reliable, lightweight second-opinion tool to assist radiologists, reduce diagnostic errors, and keep human judgment central to patient care.",
+    "keywords": ["Bone Fracture Diagnosis", "Clinical Decision Support", "Deep Learning", "Model Evaluation"]
+  }
+]

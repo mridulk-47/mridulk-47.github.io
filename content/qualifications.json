@@ -1,0 +1,44 @@
+[
+  {
+    "id": "msc-daffodil",
+    "degree": "M.Sc. in Computer Science",
+    "field": "Computer Science and Engineering",
+    "institution": "Daffodil International University",
+    "year_start": 2025,
+    "year_end": 2026,
+    "thesis": "PASSIVE MISSILE DETECTION AND THREAT CLASSIFICATION IN SOLAR BLIND UV IMAGERY USING DEEP LEARNING",
+    "advisor": "Professor. Dr. Sheak Rashed Haider Noori"
+  },
+  {
+    "id": "bsc-nitd",
+    "degree": "B.Tech. in Computer Science",
+    "field": "Computer Science and Engineering",
+    "institution": "National Institute of Technology Durgapur",
+    "year_start": 2021,
+    "year_end": 2025,
+    "thesis": "DETECTING DDOS ATTACKS WITH VARIOUS MACHINE LEARNING ALGORITHMS",
+    "advisor": "Professor. Dr. Sandip Karmakar"
+  }
+  ,
+  {
+    "id": "Hsc-DIC",
+    "degree": "Higher Secondary School Certificate ",
+    "field": "Science",
+    "institution": "Dhaka Imperial College",
+    "year_start": 2018,
+    "year_end": 2020,
+    "Board": "Dhaka Education Board",
+    "advisor": null
+  }
+   ,
+  {
+    "id": "Hsc-NIS",
+    "degree": "Secondary School Certificate ",
+    "field": "Science",
+    "institution": "National Ideal School",
+    "year_start": 2016,
+    "year_end": 2018,
+    "Board": "Dhaka Education Board",
+    "advisor": null
+  }
+]

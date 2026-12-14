@@ -1,0 +1,53 @@
+/* ============================================================
+   DESIGN TOKENS — the visual identity of the site.
+   Loaded by src/app/globals.css. Accent color is overridden
+   at runtime from content/config.toml via inline CSS vars.
+   ============================================================ */
+
+:root {
+  /* Fonts — wired to next/font in layout.tsx */
+  --font-serif: var(--font-source-serif), "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Color — light, editorial academic palette */
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --text-primary: #1c2330;
+  --text-secondary: #5b6472;
+  --accent: #2f5d8a; /* muted academic blue — overridden by config.toml */
+  --accent-soft: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  --accent-strong: color-mix(in srgb, var(--accent) 78%, #000);
+  --border: #e4e1d8;
+  --border-strong: #cfcabb;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 5.5rem;
+  --space-10: 7rem;
+  --space-11: 9rem;
+  --space-12: 12rem;
+
+  /* Radii */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(28, 35, 48, 0.05), 0 4px 16px rgba(28, 35, 48, 0.05);
+  --shadow-hover: 0 2px 4px rgba(28, 35, 48, 0.06), 0 12px 32px rgba(28, 35, 48, 0.1);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  /* Keep the site light-first; academic portfolios are conventionally light.
+     This block exists so tokens stay coherent if a dark theme is added. */
+}

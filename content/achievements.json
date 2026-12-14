@@ -1,0 +1,37 @@
+[
+  {
+    "id": "invited-talk-ictest",
+    "title": "Invited Talk: Biomedical Engineering Trends",
+    "description": "Delivered an invited talk on biomedical engineering at the 3rd International Conference on Trends in Engineering Systems and Technologies (ICTEST 2026).",
+    "year": 2026,
+    "category": "Invited Talk"
+  },
+  {
+    "id": "national-fitness-record",
+    "title": "National Fitness Record Holder",
+    "description": "Awarded medals by Sheikh Russel Shishu-Kishore Parishad for exceptional physical endurance: 500 push-ups in 15m 34s and 200 sit-ups in 9m 21s.",
+    "year": 2021,
+    "category": "Athletics"
+  },
+  {
+    "id": "law-discipline-president",
+    "title": "President, Law & Discipline Club",
+    "description": "Awarded a crest for dedicated leadership and service as the President of the Law and Discipline Club at Dhaka Imperial College.",
+    "year": 2020,
+    "category": "Leadership"
+  },
+  {
+    "id": "best-class-monitor",
+    "title": "Best Class Monitor (H.S.C)",
+    "description": "Awarded the medal for Best Class Monitor and a Certificate of Appreciation for outstanding responsibility and peer leadership during H.S.C.",
+    "year": 2020,
+    "category": "Recognition"
+  },
+  {
+    "id": "award-of-attendance",
+    "title": "Award of Attendance",
+    "description": "Received Certificates and Crests for perfect attendance and consistent dedication at Dhaka Imperial College across the 2018-2019 and 2019-2020 academic years.",
+    "year": "2018-2020",
+    "category": "Academic"
+  }
+]
