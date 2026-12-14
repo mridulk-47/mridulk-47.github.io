@@ -26,7 +26,7 @@ const sourceSerif = Source_Serif_4({
 export function generateMetadata(): Metadata {
   const config = getConfig();
   const base = siteUrl();
-  const title = `${config.name} | ${config.title}`;
+  const title = config.name;
   const description = config.tagline;
   return {
     metadataBase: new URL(base),
