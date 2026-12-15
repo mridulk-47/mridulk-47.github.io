@@ -1,7 +1,7 @@
 [
   {
     "id": "msc-daffodil",
-    "degree": "M.Sc. in Computer Science",
+    "degree": "Master of Science in Computer Science",
     "field": "Computer Science and Engineering",
     "institution": "Daffodil International University",
     "year_start": 2025,
@@ -11,7 +11,7 @@
   },
   {
     "id": "bsc-nitd",
-    "degree": "B.Tech. in Computer Science",
+    "degree": "Bachelor of Technology in Computer Science",
     "field": "Computer Science and Engineering",
     "institution": "National Institute of Technology Durgapur",
     "year_start": 2021,
